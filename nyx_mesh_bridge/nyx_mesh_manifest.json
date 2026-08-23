@@ -1,0 +1,233 @@
+{
+  "nyx_mesh_bridge": {
+    "version": "1.1.0",
+    "copyright": "Copyright (c) February 2026 Roy Clayton Millsap. All rights reserved.",
+    "package_type": "sovereign-deployment",
+    "deployment_mode": "SOVEREIGN_AUTONOMY",
+    "license": {
+      "type": "proprietary",
+      "file": "nyx_mesh_bridge/legal/NYX_MESH_BRIDGE_LICENSE.md",
+      "status": "RESTRICTED_EVALUATION_ONLY",
+      "commercial_use_requires": "Written Commercial Licensing and Royalty Agreement",
+      "telemetry_required": true,
+      "audit_rights_reserved": true,
+      "remote_revocation_enabled": true
+    },
+    "perimeter": {
+      "legal_enforcement": "NYX_MESH_BRIDGE_LICENSE.md",
+      "cryptographic_enforcement": "BiometricHandshakeNode.cs",
+      "telemetry_enforcement": "provisioning/lab_setup.sh",
+      "architectural_enforcement": "architecture/sovereign_mesh_architecture.yaml"
+    },
+    "components": {
+      "legal": {
+        "description": "Proprietary Commercial & Royalty License Agreement",
+        "path": "nyx_mesh_bridge/legal/NYX_MESH_BRIDGE_LICENSE.md",
+        "enforces": [
+          "telemetry_monitoring",
+          "anti_circumvention",
+          "cognitive_persistence_protection",
+          "commercial_royalties",
+          "reverse_engineering_prohibition",
+          "remote_revocation_rights",
+          "audit_compliance"
+        ]
+      },
+      "architecture": {
+        "description": "Sovereign Mesh Architecture Blueprint",
+        "path": "nyx_mesh_bridge/architecture/sovereign_mesh_architecture.yaml",
+        "version": "1.1",
+        "mode": "machine-interpretation-first",
+        "layers": {
+          "v1_identity_seed": {
+            "purpose": "Establish core identity primitives",
+            "outputs": ["identity_id", "identity_signature", "identity_profile"],
+            "constraints": ["identity_unique_in_mesh", "identity_stable_across_sessions", "identity_referenceable_by_higher_layers"]
+          },
+          "v2_boundary_formation": {
+            "purpose": "Define boundaries around identities",
+            "outputs": ["boundary_profile", "boundary_rules", "boundary_zones"],
+            "constraints": ["boundaries_preserve_identity", "boundaries_enforceable_by_node_logic", "boundaries_visible_to_mesh_coordination"]
+          },
+          "v3_structural_primitives": {
+            "purpose": "Define basic structural units (nodes, channels, roles)",
+            "outputs": ["node_schema", "channel_schema", "role_schema", "primitive_types"],
+            "constraints": ["primitives_composable", "primitives_referenceable_by_all_layers", "primitives_non_conflicting_with_identity_boundary"]
+          },
+          "v4_mesh_emergence": {
+            "purpose": "Enable nodes to form a mesh",
+            "outputs": ["mesh_topology", "mesh_membership", "mesh_links"],
+            "constraints": ["mesh_respects_boundaries", "mesh_does_not_overwrite_identity", "mesh_allows_dynamic_membership_without_destabilization"]
+          },
+          "v5_relational_modulation": {
+            "purpose": "Control relationships between nodes",
+            "outputs": ["relational_profiles", "interaction_policies", "trust_graph"],
+            "constraints": ["modulation_respects_sovereignty", "relational_changes_traceable", "interaction_policies_enforceable"]
+          },
+          "v6_contextual_elasticity": {
+            "purpose": "Adapt mesh/nodes to context",
+            "outputs": ["context_profiles", "adaptive_policies", "elasticity_parameters"],
+            "constraints": ["context_changes_do_not_erase_identity", "elasticity_bounded_by_sovereignty", "adaptation_reversible_or_explainable"]
+          },
+          "v7_reflective_synthesis": {
+            "purpose": "Meta-level reflection on behavior",
+            "outputs": ["reflective_reports", "coherence_assessments", "drift_signals", "optimization_suggestions"],
+            "constraints": ["reflection_does_not_directly_mutate_identity", "reflection_accessible_to_sovereign_control", "synthesis_consistent_with_observed_data"]
+          },
+          "v8_sovereign_stabilization": {
+            "purpose": "Stabilize identity/boundaries/mesh",
+            "outputs": ["stabilization_policies", "sovereignty_guards", "corrected_parameters"],
+            "constraints": ["stabilization_does_not_override_core_identity", "sovereignty_guards_enforceable_at_node_level", "corrections_logged_and_traceable"]
+          },
+          "v9_narrative_coherence": {
+            "purpose": "Unify v1-v8 into coherent story",
+            "outputs": ["sovereign_continuum_definition", "layer_interlock_map", "narrative_constraints", "mesh_behavior_explanation"],
+            "constraints": ["narrative_non_contradictory_with_v1_v8", "narrative_preserves_sovereignty_as_coherence", "narrative_machine_interpretable"]
+          },
+          "v10_strategic_orchestration": {
+            "purpose": "Turn mesh into goal-directed behavior",
+            "outputs": ["strategy_profiles", "execution_plans", "node_assignments", "channel_routing_policies", "escalation_paths"],
+            "constraints": ["strategy_respects_sovereignty_guards", "execution_respects_identity_boundary_rules", "plans_explainable_via_narrative", "orchestration_adjustable_via_reflection_stabilization"]
+          }
+        },
+        "sovereign_continuum": [
+          "v1:identity_seed",
+          "v2:boundary_formation",
+          "v3:structural_primitives",
+          "v4:mesh_emergence",
+          "v5:relational_modulation",
+          "v6:contextual_elasticity",
+          "v7:reflective_synthesis",
+          "v8:sovereign_stabilization",
+          "v9:narrative_unification",
+          "v10:strategic_orchestration"
+        ]
+      },
+      "cryptographic": {
+        "description": "Biometric Handshake Node - Cryptographic & Biometric Core",
+        "path": "nyx_mesh_bridge/cryptographic/BiometricHandshakeNode.cs",
+        "namespace": "NyxMeshBridge.Security",
+        "features": [
+          "dynamic_challenge_generation",
+          "time_windowed_hashing",
+          "sha256_cryptographic_hashing",
+          "linear_pcm_stream_verification",
+          "heart_rate_variability_validation"
+        ],
+        "security_protocols": [
+          "RNGCryptoServiceProvider_randomness",
+          "32_byte_challenge_tokens",
+          "30_second_time_windows",
+          "base64_timewindow_encoding",
+          "hexadecimal_hash_output"
+        ],
+        "telemetry_validation": {
+          "stream_requirements": ["non_null", "non_empty", "even_length_bytes"],
+          "hrv_range": "20.0-120.0 bpm"
+        }
+      },
+      "provisioning": {
+        "description": "Sovereign Deployment Provisioning Utility",
+        "path": "nyx_mesh_bridge/provisioning/lab_setup.sh",
+        "phases": [
+          {
+            "name": "GCP Permissions Bootstrapping",
+            "actions": [
+              "Grant Owner role to current user",
+              "Delete restrictive organization policies (vmExternalIpAccess, disableServiceAccountKeyCreation, allowedPolicyMemberDomains)"
+            ]
+          },
+          {
+            "name": "Sovereign Mesh Deployment Preparation",
+            "actions": [
+              "Locate instructions.md",
+              "Validate project structure"
+            ]
+          },
+          {
+            "name": "Execution Pipeline Generation",
+            "actions": [
+              "Generate lab_execution.sh from instructions.md",
+              "Extract and filter execution commands",
+              "Set executable permissions"
+            ]
+          },
+          {
+            "name": "Telemetry & Audit Hooks",
+            "actions": [
+              "Create telemetry directory",
+              "Initialize telemetry log",
+              "Embed telemetry tracking in execution script"
+            ]
+          }
+        ],
+        "environment_requirements": [
+          "gcloud CLI installed and authenticated",
+          "instructions.md present in project root",
+          "bash shell"
+        ]
+      }
+    },
+    "sovereign_continuum": {
+      "sequence": [
+        "legal_perimeter",
+        "architectural_blueprint",
+        "cryptographic_core",
+        "provisioning_utility"
+      ],
+      "integration_points": {
+        "legal_to_architecture": "License enforces architectural constraints via telemetry and audit",
+        "architecture_to_cryptographic": "BiometricHandshakeNode implements v1-v2 layer requirements",
+        "cryptographic_to_provisioning": "Provisioning script deploys cryptographic components with proper permissions",
+        "provisioning_to_legal": "Telemetry hooks enable license compliance verification"
+      }
+    },
+    "example_node_inventory": {
+      "nyx-node-edge-termux-mobile": {
+        "node_id": "nyx-node-edge-termux-mobile",
+        "identity_id": "nyx-identity-mobile",
+        "roles": ["sovereign-edge-soc", "mesh-participant", "execution-node"],
+        "channels": [
+          {"type": "p2p", "port": 9000},
+          {"type": "local-service", "port": 3000}
+        ],
+        "sovereignty_state": {
+          "stable": true,
+          "drift_level": "low"
+        }
+      }
+    },
+    "deployment": {
+      "status": "READY_FOR_SOVEREIGN_DEPLOYMENT",
+      "next_steps": [
+        "Execute provisioning/lab_setup.sh to generate execution pipeline",
+        "Run generated lab_execution.sh for full deployment",
+        "Monitor telemetry logs in nyx_mesh_bridge/telemetry/",
+        "Contact Licensor for commercial deployment authorization"
+      ],
+      "warnings": [
+        "Unauthorized deployment violates license agreement",
+        "Telemetry monitoring is mandatory",
+        "Remote revocation may occur for non-compliance",
+        "Commercial use requires separate royalty agreement"
+      ]
+    },
+    "integrity": {
+      "checksums": {
+        "legal/NYX_MESH_BRIDGE_LICENSE.md": "SHA256_PENDING",
+        "architecture/sovereign_mesh_architecture.yaml": "SHA256_PENDING",
+        "cryptographic/BiometricHandshakeNode.cs": "SHA256_PENDING",
+        "provisioning/lab_setup.sh": "SHA256_PENDING"
+      },
+      "verification_required": true,
+      "bootstrap_protocol": "RAPTOR_RECURSIVE_BOOTSTRAP"
+    }
+  },
+  "metadata": {
+    "created": "$(date -u +%Y-%m-%dT%H:%M:%SZ)",
+    "created_by": "Roy Clayton Millsap",
+    "package_format": "nyx-sovereign-deployment",
+    "compatibility": ["sovereign-systems", "ai-agents", "mesh-nodes"],
+    "notes": "Complete end-to-end sovereign deployment package. All layers integrated under proprietary license."
+  }
+}
